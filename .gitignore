@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python test/cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# =========================
+# C++ / CMake
+# =========================
+
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+*.out
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+
+# =========================
+# Data
+# =========================
+
+# Large datasets
+data/*.csv
+data/*.json
+data/*.parquet
+
+# Keep directory
+!data/.gitkeep
+
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
